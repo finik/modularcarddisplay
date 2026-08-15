@@ -1,0 +1,6 @@
+trimesh==5.0.0
+manifold3d
+shapely
+numpy
+rtree
+matplotlib
